@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cocozzz123.github.io/gpt-recharge-guide/sitemap.xml
